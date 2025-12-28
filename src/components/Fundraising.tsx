@@ -18,7 +18,7 @@ export default function Fundraising() {
           </p>
           <div className="payment-box">
             <img
-              src="/qrcode_(1).jpeg"
+              src="/qr.jpeg"
               alt="Razorpay QR Code"
               className="qr-code"
             />
